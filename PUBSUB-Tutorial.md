@@ -2,7 +2,11 @@ RediBox core PUBSUB is more than just the standard ioredis/node_redis clients si
 
 A number of methods exist to handle PUBSUB with Redis which can be found at the [API Specification](API).
 
+RediBox PUBSUB is an internal [Hook](Hook-Specification) and is accessed via the `pubsub` namespace on RediBox.
+
 ## Usage
+
+All PUBSUB 
 
 ```javascript
 RediBox
@@ -18,3 +22,4 @@ RediBox
      },
   );
 ```
+
