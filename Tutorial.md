@@ -43,3 +43,7 @@ RediBox.on('ready' error => {
     console.error('RediBox failed to load', error);
 });
 ```
+
+***
+
+[_Configuration_](Configuration)
