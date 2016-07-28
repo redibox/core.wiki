@@ -1,7 +1,7 @@
 ## RediBox
 * [Overview](Overview)
 * [Tutorial](Tutorial)
-  * [Core](Tutorial:-Core)
+  * [Core](Tutorial-Core)
   * [PUBSUB](Tutorial-PubSub)
   * [Cluster](Tutorial-Cluster)
 * [Configuration](Configuration)
