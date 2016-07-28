@@ -1,5 +1,5 @@
 ## RediBox
-* [Overview](#)
+* [Overview](Overview)
 * [Tutorial](#)
 * [Configuration](#)
   * [Usage with SailsJS](#)
