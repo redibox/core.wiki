@@ -18,7 +18,7 @@ You'll now want to create a single instance of RediBox, usually during or before
 const RediBox = new RB();
 ```
 
-> Check out the [configuration page](#) for a full list of options.
+> Check out the [configuration page](Configuration) for a full list of options.
 
 ### Listening for RediBox events
 
