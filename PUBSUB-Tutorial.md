@@ -6,8 +6,6 @@ RediBox PUBSUB is an internal [Hook](Hook-Specification) and is accessed via the
 
 ## Usage
 
-All PUBSUB 
-
 ```javascript
 RediBox
   .pubsub
