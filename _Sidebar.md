@@ -1,9 +1,9 @@
 ## RediBox
 * [Overview](Overview)
 * [Tutorial](Tutorial)
-  * [Core](Tutorial-Core)
-  * [PUBSUB](Tutorial-PubSub)
-  * [Cluster](Tutorial-Cluster)
+  * [Core](Core-Tutorial)
+  * [PUBSUB](PubSub-Tutorial)
+  * [Cluster](Cluster-Tutorial)
 * [Configuration](Configuration)
   * [Usage with SailsJS](Configuration-SailsJS)
 * [API](API)
