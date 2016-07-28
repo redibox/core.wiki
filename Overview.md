@@ -1,0 +1,7 @@
+RediBox is a library which utilises the power of [Redis](http://redis.io) to bring PUBSUB subscription management to Node.JS. 
+
+## Features
+
+RediBox offers out of the box support for clusters, sentinels and standalone Redis servers. It provide utilities for Redis client connection monitoring, scaling cluster reads with READONLY, advanced subscriptions via PUBSUB, lua script management and executing commands against a cluster.
+
+RediBox is highly extensible via [Hooks](#).
