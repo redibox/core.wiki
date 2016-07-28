@@ -5,7 +5,7 @@
   * [PUBSUB](PubSub-Tutorial)
 * [Configuration](Configuration)
   * [Usage with SailsJS](Configuration-SailsJS)
-* [API](API)
+* API
   * [Core](Core-API)
   * [PUBSUB](PubSub-API)
 * [Hook Specification](Hook-Specification)
