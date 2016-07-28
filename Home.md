@@ -1,1 +1,3 @@
-Docs
+<script>
+console.log('test');
+</script>
