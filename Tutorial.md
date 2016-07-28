@@ -26,7 +26,7 @@ Using the RediBox instance, you're now able to listen for the broadcasted events
 
 #### `ready`
 
-`ready` is fired after a successful Redis connection and once all RediBox [Hooks](#) have been loaded.
+Fired after a successful Redis connection and once all RediBox [Hooks](#) have been loaded.
 
 ```
 RediBox.on('ready' () => {
@@ -36,11 +36,10 @@ RediBox.on('ready' () => {
 
 #### `error`
 
-`error` is fired if the connection to Redis fails or any [Hooks](#) fail to load.
+Fired if the connection to Redis fails or any [Hooks](#) fail to load.
 
 ```
 RediBox.on('ready' error => {
     console.error('RediBox failed to load', error);
 });
 ```
-
