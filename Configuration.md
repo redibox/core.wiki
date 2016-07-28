@@ -1,6 +1,6 @@
 Whilst [creating a new instance](Tutorial#create-a-redibox-instance) of RediBox, you're able to pass in custom configuration options as the first parameter.
 
-```
+```javascript
 const RediBox = new RB({
   redis: {
     host: 'my-redis-host.com',
