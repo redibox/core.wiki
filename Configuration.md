@@ -15,6 +15,6 @@ The [default configuration](https://github.com/redibox/core/blob/master/src/defa
 
 ### redis
 
-* [scaleReads](https://github.com/luin/ioredis#read-write-splitting) (**all**, slave)
-* [dropBufferSupport](https://github.com/luin/ioredis/wiki/Improve-Performance#dropbuffersupport-option) (**true**, false)
+* [scaleReads](https://github.com/luin/ioredis#read-write-splitting) (**all**, _slave_)
+* [dropBufferSupport](https://github.com/luin/ioredis/wiki/Improve-Performance#dropbuffersupport-option) (**true**, _false_)
 
