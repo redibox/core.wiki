@@ -16,4 +16,4 @@ It is also highly extensible via [Hooks](#).
 
 ***
 
-[_Tutorial_](#)
+[_Tutorial_](Tutorial)
