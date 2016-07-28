@@ -22,3 +22,9 @@ The [default configuration](https://github.com/redibox/core/blob/master/src/defa
 * host ('127.0.0.1', _string_)
 * port (6379, _integer_)
 * db (0, _integer_)
+
+### pubsub
+
+### log
+
+### hooks
