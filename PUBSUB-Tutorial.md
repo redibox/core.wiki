@@ -6,6 +6,7 @@ A number of methods exist to handle PUBSUB with Redis which can be found at the 
 
 ```javascript
 RediBox
+  .pubsub
   .subscribe(
     'fooChannel', 
      message => {
