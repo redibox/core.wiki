@@ -3,7 +3,6 @@
 * [Tutorial](Tutorial)
   * [Core](Core-Tutorial)
   * [PUBSUB](PubSub-Tutorial)
-  * [Cluster](Cluster-Tutorial)
 * [Configuration](Configuration)
   * [Usage with SailsJS](Configuration-SailsJS)
 * [API](API)
