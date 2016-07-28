@@ -5,7 +5,15 @@ A number of methods exist to handle PUBSUB with Redis which can be found at the 
 ## Usage
 
 ```
-RediBox.publish('fooChannel', {
-  foo: 'bar',
-});
+RediBox
+  .subscribe(
+    'fooChannel', 
+     message => {
+       console.log('new message!', message);
+     },
+     error => {
+       if (error) console.error('Error while subscribing', error);
+       else console.log('Subscribed to fooChannel');
+     },
+  );
 ```
