@@ -6,7 +6,7 @@
 * [Hook Specification](#)
 
 ### Cache
-* [Overview](/Cache)
+* [Overview](Cache)
 
 ### Job
 * [Overview](#)
