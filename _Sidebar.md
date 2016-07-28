@@ -1,9 +1,10 @@
 ## RediBox
 * [Overview](Overview)
 * [Tutorial](Tutorial)
-* [Configuration](#)
-  * [Usage with SailsJS](#)
-* [Hook Specification](#)
+* [Configuration](Configuration)
+  * [Usage with SailsJS](Configuration-SailsJS)
+* [API](API)
+* [Hook Specification](Hook-Specification)
 
 ### Cache
 * [Overview](Cache)
