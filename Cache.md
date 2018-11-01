@@ -84,7 +84,7 @@ Usage example:
   RediBox.hooks.cache.wrapPromise('collection_of_cats', new Promise((resolve, reject) => {
     // after the first time and for the next 5 minutes this will just come from redis cache
     return resolve(['meow', 'meow', 'angry_meow']);
-  }), 360); // cache them for 5 minutes
+  }), 300); // cache them for 5 minutes
 ```
 
 The optional 4th param, `skipCache`, allows you to bypass caching and just exec the passed promise as normal.
